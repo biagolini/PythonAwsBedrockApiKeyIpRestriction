@@ -1,0 +1,13 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": ["bedrock:CallWithBearerToken", "bedrock:InvokeModel"],
+      "Resource": "*",
+      "Condition": {
+        "IpAddress": { "aws:SourceIp": ["<your-public-ip>/32"] }
+      }
+    }
+  ]
+}
